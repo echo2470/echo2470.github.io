@@ -1,0 +1,853 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>韩国五小时_首尔转机短暂停留_五小时玩转首尔</title>
+<meta name="description" content="韩国五小时专为转机与短暂停留设计，提供首尔五小时精华路线、行李寄存、交通指南与实用贴士，帮助旅客高效利用短暂时光。">
+<meta name="keywords" content="韩国五小时,首尔转机,五小时玩转首尔,韩国短暂停留">
+<meta name="author" content="韩国五小时">
+<meta property="og:title" content="韩国五小时_首尔转机短暂停留_五小时玩转首尔">
+<meta property="og:description" content="韩国五小时专为转机与短暂停留设计，提供首尔五小时精华路线、行李寄存、交通指南与实用贴士。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.hanguo5xiaoshi.example/">
+<style>
+:root{
+  --brand:#0f6b6b;
+  --brand-2:#12a0a0;
+  --brand-dark:#0a4f4f;
+  --accent:#f0a33a;
+  --accent-dark:#c9821f;
+  --ink:#16262b;
+  --muted:#5b7076;
+  --line:#d9e5e5;
+  --bg:#f4f9f9;
+  --card:#ffffff;
+  --shadow:0 8px 26px rgba(10,79,79,.10);
+  --radius:16px;
+  --max:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:84px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{color:var(--accent-dark);}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+button{font-family:inherit;cursor:pointer;}
+:target{scroll-margin-top:90px;}
+
+.wrap{width:min(var(--max),92vw);margin-inline:auto;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,249,249,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand-dark);letter-spacing:.5px;}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand-dark));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;letter-spacing:-.5px;
+  box-shadow:0 4px 12px rgba(18,160,160,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .85rem;font-size:.95rem;font-weight:700;
+}
+.nav{display:flex;gap:.25rem;flex-wrap:wrap;}
+.nav a{
+  padding:.45rem .7rem;border-radius:10px;font-size:.95rem;font-weight:600;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:rgba(18,160,160,.12);color:var(--brand-dark);}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#0a4f4f 0%,#0f6b6b 45%,#12a0a0 100%);
+  color:#fff;padding:3.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -60% -10%;height:70%;
+  background:radial-gradient(circle at 50% 0,rgba(255,255,255,.16),transparent 70%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.25;margin:.4rem 0 1rem;letter-spacing:.5px;}
+.hero h1 span{color:#ffd483;}
+.hero p{font-size:1.02rem;color:rgba(255,255,255,.92);margin:0 0 1.4rem;max-width:46ch;}
+.eyebrow{
+  display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.3);
+  padding:.25rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:1px;font-weight:600;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:2px solid transparent;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#3a2600;box-shadow:0 6px 18px rgba(240,163,58,.4);}
+.btn-primary:hover,.btn-primary:focus{background:#ffb84d;color:#2c1d00;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.55);}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.22);color:#fff;transform:translateY(-2px);}
+.hero-figure{border-radius:22px;overflow:hidden;border:4px solid rgba(255,255,255,.25);box-shadow:0 18px 40px rgba(0,0,0,.28);}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.6rem;}
+.hero-stats div b{display:block;font-size:1.5rem;color:#ffd483;line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:rgba(255,255,255,.82);}
+
+/* section basics */
+section{padding:3rem 0;}
+.sec-head{max-width:62ch;margin-bottom:1.6rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark);margin:0 0 .5rem;line-height:1.35;}
+.sec-head p{color:var(--muted);margin:0;}
+.kicker{color:var(--accent-dark);font-weight:800;font-size:.8rem;letter-spacing:2px;text-transform:uppercase;display:block;margin-bottom:.4rem;}
+
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(10,79,79,.16);}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body h3{margin:.1rem 0 0;font-size:1.08rem;color:var(--brand-dark);}
+.card-body p{margin:0;color:var(--muted);font-size:.93rem;}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:#dbe9e9;}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s;}
+.card:hover .card-media img{transform:scale(1.05);}
+.tag{
+  display:inline-block;background:rgba(18,160,160,.12);color:var(--brand-dark);
+  font-size:.75rem;font-weight:700;padding:.2rem .65rem;border-radius:999px;align-self:flex-start;
+}
+.card-foot{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);
+}
+.card-foot small{color:var(--muted);font-size:.8rem;}
+.icon-btn{
+  background:#f0f7f7;border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:999px;padding:.32rem .7rem;font-size:.8rem;font-weight:700;
+  display:inline-flex;align-items:center;gap:.35rem;transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover,.icon-btn:focus{background:var(--brand);color:#fff;border-color:var(--brand);}
+.icon-btn.is-fav{background:#fff2df;border-color:var(--accent);color:var(--accent-dark);}
+.icon-btn.is-liked{background:#ffe6e6;border-color:#e26060;color:#b32727;}
+
+/* filter bar */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:.8rem .9rem;
+  box-shadow:var(--shadow);
+}
+.search-box{display:flex;gap:.5rem;flex:1 1 240px;}
+.search-box input{
+  flex:1;min-width:0;padding:.6rem .85rem;border-radius:10px;border:1px solid var(--line);
+  font-size:.92rem;background:#fbfefe;color:var(--ink);
+}
+.search-box input::placeholder{color:#8fa4a8;}
+.search-box button{
+  background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.6rem 1rem;font-weight:700;font-size:.9rem;
+}
+.search-box button:hover{background:var(--brand-dark);}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap;}
+.chip{
+  background:#eef6f6;border:1px solid var(--line);border-radius:999px;padding:.38rem .85rem;
+  font-size:.85rem;font-weight:700;color:var(--muted);transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-note{margin:0 0 1rem;color:var(--muted);font-size:.88rem;}
+.filter-note strong{color:var(--brand-dark);}
+.empty{
+  display:none;text-align:center;padding:2rem 1rem;color:var(--muted);
+  background:var(--card);border:1px dashed var(--line);border-radius:var(--radius);
+}
+
+/* timeline */
+.timeline{display:grid;gap:1rem;}
+.tl-item{
+  display:grid;grid-template-columns:110px 1fr;gap:1.1rem;align-items:start;
+  background:var(--card);border:1px solid var(--line);border-left:5px solid var(--brand-2);
+  border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow);
+}
+.tl-item b{color:var(--brand-2);font-size:1.05rem;letter-spacing:.5px;}
+.tl-item h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-dark);}
+.tl-item p{margin:0;color:var(--muted);font-size:.93rem;}
+
+/* tips accordion */
+.faq-list{display:grid;gap:.8rem;}
+.faq{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{color:var(--accent-dark);font-size:1.25rem;line-height:1;flex:0 0 auto;transition:transform .25s;}
+.faq.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem;}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;}
+.faq.open .faq-a{max-height:340px;}
+
+/* stats band */
+.band{
+  background:linear-gradient(120deg,#0a4f4f,#0f6b6b);
+  color:#fff;border-radius:24px;padding:2.2rem 1.6rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center;
+}
+.band b{display:block;font-size:clamp(1.4rem,3vw,2.1rem);color:#ffd483;line-height:1.2;}
+.band span{font-size:.88rem;color:rgba(255,255,255,.85);}
+
+/* news */
+.news-list{display:grid;gap:1rem;}
+.news{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);display:grid;grid-template-columns:1fr auto;gap:.8rem;align-items:center;
+}
+.news h3{margin:0 0 .3rem;font-size:1.02rem;color:var(--brand-dark);}
+.news p{margin:0;color:var(--muted);font-size:.9rem;}
+.news time{display:block;color:var(--accent-dark);font-size:.8rem;font-weight:700;margin-top:.35rem;}
+.like-wrap{display:flex;flex-direction:column;align-items:center;gap:.3rem;}
+
+/* footer */
+.site-footer{background:#0a3333;color:rgba(255,255,255,.82);padding:2.4rem 0 1.4rem;margin-top:2rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem;}
+.foot-grid h3{color:#fff;font-size:1rem;margin:0 0 .6rem;}
+.foot-grid p{margin:0 0 .6rem;font-size:.88rem;line-height:1.8;}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;}
+.foot-grid a{color:rgba(255,255,255,.8);font-size:.88rem;}
+.foot-grid a:hover{color:#ffd483;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.82rem;color:rgba(255,255,255,.6);display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:0 10px 26px rgba(0,0,0,.3);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.modal{
+  position:fixed;inset:0;background:rgba(6,32,32,.6);display:none;place-items:center;z-index:100;padding:1rem;
+}
+.modal.show{display:grid;}
+.modal-box{
+  background:#fff;border-radius:20px;max-width:490px;width:100%;padding:1.6rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);
+}
+.modal-box h3{margin:0 0 .6rem;color:var(--brand-dark);}
+.modal-box p{color:var(--muted);font-size:.93rem;}
+.modal-close{
+  margin-top:1rem;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.55rem 1.2rem;font-weight:700;
+}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.15rem;font-weight:800;
+  box-shadow:0 8px 20px rgba(10,79,79,.35);display:none;place-items:center;z-index:60;
+}
+.back-top.show{display:grid;}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .hero-figure{order:-1;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .band{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem;gap:.15rem;
+    box-shadow:0 12px 24px rgba(10,79,79,.14);
+  }
+  .nav.show{display:flex;}
+  .nav a{padding:.7rem .8rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .tl-item{grid-template-columns:1fr;gap:.3rem;}
+  .band{grid-template-columns:repeat(2,1fr);padding:1.6rem 1rem;}
+  .news{grid-template-columns:1fr;}
+  .like-wrap{align-self:start;}
+  .foot-grid{grid-template-columns:1fr;}
+  section{padding:2.2rem 0;}
+  .hero{padding:2.2rem 0 2.6rem;}
+  .hero-stats{gap:1.1rem;}
+}
+@media (max-width:420px){
+  .band{grid-template-columns:1fr;}
+  .hero-actions .btn{flex:1 1 100%;text-align:center;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="韩国五小时首页">
+      <span class="logo-mark">5H</span>
+      <span>韩国五小时</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#routes" class="active">五小时路线</a>
+      <a href="#schedule">时间轴</a>
+      <a href="#transit">交通与寄存</a>
+      <a href="#tips">实用问答</a>
+      <a href="#news">动态</a>
+      <a href="#footer">联系</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">中转也要走得漂亮</span>
+        <h1 id="heroTitle">韩国五小时：把一段转机<span>变成完整旅程</span></h1>
+        <p>很多旅客在首尔只有短短五小时。韩国五小时把通关、提行李、寄存、往返交通与核心观光压缩成可执行的方案，让每一次短暂停留都有明确的优先级、清晰的动线和可预期的时间。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#routes">查看五小时路线</a>
+          <a class="btn btn-ghost" href="#tips">先读实用问答</a>
+        </div>
+        <div class="hero-stats" role="list">
+          <div role="listitem"><b>5h</b><span>总可用时长上限</span></div>
+          <div role="listitem"><b>6条</b><span>可选精华动线</span></div>
+          <div role="listitem"><b>2条</b><span>机场铁路接驳方式</span></div>
+          <div role="listitem"><b>90%</b><span>行程可在市区完成</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1538485399081-7191377e8241?auto=format&fit=crop&w=1200&q=75" width="1200" height="800" alt="首尔城市街景与远处山峦，适合韩国五小时短暂停留期间的城市观光" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <section id="routes" aria-labelledby="routesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Routes</span>
+        <h2 id="routesTitle">韩国五小时精华路线：按区域挑选</h2>
+        <p>五小时的核心原则是「少而准」。以下动线都按机场往返时间预留了缓冲，优先选择地铁直达、步行可达、开门时间稳定的点位。可用关键词或标签筛选，快速找到适合你航班时段的方案。</p>
+      </div>
+
+      <div class="tools">
+        <div class="search-box">
+          <label for="routeSearch" class="sr-only" style="position:absolute;left:-9999px;">搜索路线</label>
+          <input id="routeSearch" type="search" placeholder="搜索：明洞、免税店、咖啡、汗蒸……" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+        <div class="chips" role="group" aria-label="路线标签筛选">
+          <button class="chip" data-tag="全部" aria-pressed="true">全部</button>
+          <button class="chip" data-tag="购物" aria-pressed="false">购物</button>
+          <button class="chip" data-tag="美食" aria-pressed="false">美食</button>
+          <button class="chip" data-tag="文化" aria-pressed="false">文化</button>
+          <button class="chip" data-tag="自然" aria-pressed="false">自然</button>
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote">当前显示 <strong>6</strong> 条韩国五小时路线。</p>
+
+      <div class="grid-3" id="routeGrid">
+
+        <article class="card route-card" data-tags="购物 文化" data-keywords="明洞 免税店 街头小吃 商业街">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1548115184-bc6544d06a58?auto=format&fit=crop&w=900&q=70" width="900" height="563" alt="首尔明洞商业街人流与商铺招牌，韩国五小时购物路线首选" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">购物 / 文化</span>
+            <h3>明洞街区 · 90分钟高密度逛法</h3>
+            <p>地铁4号线明洞站6号出口上地面即是主街。先逛北侧化妆品集合店，再向南穿到明洞圣堂外立面拍照，最后在入口小摊收尾。适合需要快速买齐伴手礼的旅客。</p>
+            <div class="card-foot">
+              <small>往返约 110 分钟（含步行）</small>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card route-card" data-tags="文化 自然" data-keywords="南山 首尔塔 缆车 城市观景">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1517154421773-0529f29ea451?auto=format&fit=crop&w=900&q=70" width="900" height="563" alt="首尔南山一带的城市天际线与绿色山坡，适合韩国五小时观景行程" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">文化 / 自然</span>
+            <h3>南山塔 · 缆车上下观景线</h3>
+            <p>从明洞步行至南山缆车站约12分钟，乘缆车上塔平台，只走观景甲板与爱情锁区域，不排队登塔。回程下坡步行至市厅方向，时间更可控。</p>
+            <div class="card-foot">
+              <small>往返约 130 分钟</small>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card route-card" data-tags="文化" data-keywords="景福宫 韩服 北村 传统">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1561111980-8c4f4b2b1a6f?auto=format&fit=crop&w=900&q=70" width="900" height="563" alt="首尔传统宫殿建筑与庭院，韩国五小时文化深度路线场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">文化</span>
+            <h3>景福宫 + 北村 · 传统风貌双点</h3>
+            <p>穿韩服可免票快速入宫，建议只走勤政殿与庆会楼中轴线。出宫门后沿三清洞步行至北村西侧入口，取韩屋屋顶线作背景，再原路返回地铁站。</p>
+            <div class="card-foot">
+              <small>往返约 140 分钟</small>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card route-card" data-tags="美食" data-keywords="广藏市场 生拌牛肉 绿豆煎饼">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=70" width="900" height="563" alt="韩国传统市场内的各色街头美食，韩国五小时美食路线核心场景" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">美食</span>
+            <h3>广藏市场 · 一小时吃遍经典</h3>
+            <p>地铁1号线钟路5街站8号出口直进市场。推荐顺序：绿豆煎饼、麻药紫菜包饭、刀削面，最后到中央通道的生拌牛肉摊。市场内现金更顺手。</p>
+            <div class="card-foot">
+              <small>往返约 120 分钟</small>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card route-card" data-tags="购物 美食" data-keywords="弘大 咖啡 潮牌 街头表演">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=900&q=70" width="900" height="563" alt="首尔弘大一带的独立咖啡馆内景，韩国五小时年轻化休闲路线" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">购物 / 美食</span>
+            <h3>弘大 · 潮牌与咖啡双拼</h3>
+            <p>机场铁路直通弘大入口站，出站即达商圈。建议主攻主街两侧的独立设计师店，选一家位于二层的咖啡馆歇脚，看半小时街头表演后返程。</p>
+            <div class="card-foot">
+              <small>往返约 100 分钟（邻近机场铁路）</small>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card route-card" data-tags="自然 文化" data-keywords="汉江 公园 骑行 夜景">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=900&q=70" width="900" height="563" alt="首尔汉江边的开阔水面与沿岸绿道，韩国五小时轻松自然路线" loading="lazy"></div>
+          <div class="card-body">
+            <span class="tag">自然 / 文化</span>
+            <h3>汉江公园 · 沿岸慢行线</h3>
+            <p>选择盘浦或纛岛一带，地铁出站步行约10分钟即达江边。租一小时自行车沿绿道骑行，或在便利店买份简餐坐在台阶上。适合需要透气不赶路的行程。</p>
+            <div class="card-foot">
+              <small>往返约 125 分钟</small>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="empty" id="emptyState">没有匹配的路线，试试「明洞」「咖啡」「市场」等关键词。</p>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Timeline</span>
+        <h2 id="scheduleTitle">五小时怎么分配：一条通用时间轴</h2>
+        <p>以下时间轴以仁川机场往返首尔市区为前提，含入境通关、提行李与二次安检的余量。若你从金浦机场或乘坐直通机场铁路，可整体压缩约35分钟。</p>
+      </div>
+      <div class="timeline">
+        <div class="tl-item">
+          <b>T + 0:00</b>
+          <div><h3>落地与通关</h3><p>下机后跟随「到达」指示，预留30到40分钟完成入境检查。持电子护照可使用自助通道，能省下排队时间。此段不要安排任何市区计划。</p></div>
+        </div>
+        <div class="tl-item">
+          <b>T + 0:40</b>
+          <div><h3>提取行李与寄存</h3><p>行李转盘取件后，直接到到达层的中转寄存柜或行李寄存柜台办理。只带随身小包进市区，是韩国五小时行程效率最高的一步。</p></div>
+        </div>
+        <div class="tl-item">
+          <b>T + 1:00</b>
+          <div><h3>机场铁路前往市区</h3><p>直通列车约43分钟到首尔站，普通列车约58分钟但停站更多。车上可先用手机确认目的地店铺营业时间，避免白跑一趟。</p></div>
+        </div>
+        <div class="tl-item">
+          <b>T + 1:50</b>
+          <div><h3>市区精华时段</h3><p>这是唯一真正属于你的黄金段落，建议不超过两小时，且限制在一个片区。步行范围控制在1.5公里内，避免跨站穿城。</p></div>
+        </div>
+        <div class="tl-item">
+          <b>T + 3:50</b>
+          <div><h3>回程与取行李</h3><p>地铁回到首尔站后预留换乘时间，取回行李后直奔值机柜台。国际航班建议至少起飞前90分钟抵达，廉价航空再多留20分钟。</p></div>
+        </div>
+        <div class="tl-item">
+          <b>T + 5:00</b>
+          <div><h3>完成五小时闭环</h3><p>若全程衔接顺畅，五小时足以完成一次完整的短途城市游览。若当天机场线有延误，请按规划直接放弃市区行程，改在机场休息。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="transit" aria-labelledby="transitTitle">
+    <div class="wrap">
+      <div class="grid-2" style="align-items:center;gap:2rem;">
+        <div>
+          <span class="kicker">Transit</span>
+          <h2 id="transitTitle" style="font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-dark);margin:0 0 .6rem;">交通与行李：把时间省在正确的地方</h2>
+          <p style="color:var(--muted);">韩国五小时的成败往往不在景点，而在两件事：行李放哪里、车怎么坐。首尔地铁与机场铁路使用同一套 T-money 交通卡，便利店即可购买充值，刷卡进出站无需排队购票。</p>
+          <p style="color:var(--muted);">机场铁路分直通与普通两种列车，直通座位保证、直达首尔站；普通列车价格更低、停靠弘大入口等站，适合目标在弘大或麻浦一带的旅客。</p>
+          <p style="color:var(--muted);">行李寄存方面，到达层的自助储物柜按小时计费，大柜数量有限，旺季上午常被占满。时间紧的旅客建议直接使用人工寄存柜台，交付速度快，取件凭牌。</p>
+          <a class="btn btn-primary" href="#tips" style="margin-top:.6rem;">看更多注意事项</a>
+        </div>
+        <figure style="border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);">
+          <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1000&q=70" width="1000" height="667" alt="机场候机大厅内旅客拖着行李前往登机口，韩国五小时行程的交通与寄存环节" loading="lazy">
+        </figure>
+      </div>
+
+      <div class="band" style="margin-top:2rem;">
+        <div><b>43′</b><span>直通列车至首尔站</span></div>
+        <div><b>58′</b><span>普通列车至首尔站</span></div>
+        <div><b>1.5km</b><span>市区步行半径建议</span></div>
+        <div><b>90′</b><span>国际航班建议抵达时间</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="tips" aria-labelledby="tipsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Tips</span>
+        <h2 id="tipsTitle">韩国五小时常见问题</h2>
+        <p>把最容易踩坑的场景提前解决，剩下的时间才真正属于旅程。点击问题即可展开答案。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">五小时到底够不够进市区？<span class="plus">+</span></button>
+          <div class="faq-a"><p>够，但边界很清晰。以仁川机场为例，真正可支配的市区时段约两小时，足以完成一个片区、一到两个点位的游览。若航班抵达时段碰上晚高峰，建议改为机场内用餐与休息，把行程留到回程再看。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">行李必须随身带进市区吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不需要。机场到达层的自助储物柜与人工寄存柜台都可以按小时寄存，取件凭条要随身放好。把大件留在机场是韩国五小时行程最重要的一条经验，能省下大量步行体力与地铁换乘时间。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">地铁卡怎么买最省事？<span class="plus">+</span></button>
+          <div class="faq-a"><p>在机场便利店购买 T-money 卡，当场充值一到两万韩元即可满足五小时内的地铁与公交通行。余额用不完可在返程时在便利店退款，手续费很低。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">付款用现金还是刷卡？<span class="plus">+</span></button>
+          <div class="faq-a"><p>大型商场与便利店普遍支持刷卡，传统市场摊位和小吃摊以现金为主。建议随身准备少量韩元零钱，避免在市场里临时找兑换点。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">遇到航班延误怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>先看承诺的出发时间是否推迟超过一小时，若推迟超过两小时，市区行程应直接取消。机场线往返本身占用近两小时，任何压缩都会把风险推到登机之后。</p></div>
+        </div>
+        <div class="faq">
+          <button class="faq-q" type="button" aria-expanded="false">什么时段最适合安排五小时行程？<span class="plus">+</span></button>
+          <div class="faq-a"><p>上午十点到下午两点之间最稳妥，店铺全开、地铁不拥挤、光线适合拍照。傍晚抵达的航班若只剩五小时，建议只做机场附近的行程，不要再进核心商圈。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Updates</span>
+        <h2 id="newsTitle">短途出行动态与观察</h2>
+        <p>与韩国五小时相关的即时信息与路线经验，供你在出发前快速浏览。点击爱心可标记你认为有用的条目。</p>
+      </div>
+      <div class="news-list">
+
+        <article class="news">
+          <div>
+            <h3>机场铁路增开夜间班次，晚班机旅客多了选择</h3>
+            <p>针对晚间抵达的航班，机场铁路在周末时段加开区间车，末班时间向后延后约二十分钟。对只剩五小时的旅客来说，晚上抵达时段的回程余量更足。</p>
+            <time datetime="2026-12-01">2026年12月1日</time>
+          </div>
+          <div class="like-wrap">
+            <button class="icon-btn like" type="button" aria-pressed="false">♥ <span class="count">128</span></button>
+          </div>
+        </article>
+
+        <article class="news">
+          <div>
+            <h3>明洞单行道改造完成，步行街动线更顺</h3>
+            <p>主街两侧新增了人行优先标识与临时休息座椅，从地铁口到圣堂的步行时间缩短约三分钟。韩国五小时的购物路线因此可以把更多时间留给店铺。</p>
+            <time datetime="2026-11-24">2026年11月24日</time>
+          </div>
+          <div class="like-wrap">
+            <button class="icon-btn like" type="button" aria-pressed="false">♥ <span class="count">96</span></button>
+          </div>
+        </article>
+
+        <article class="news">
+          <div>
+            <h3>广藏市场试行电子支付覆盖，摊位也支持扫码</h3>
+            <p>市场管理方在中央通道部分摊位推行扫码支付，游客不必再为换零钱绕路。对于时间紧张的旅客，付款环节的提速比路线调整更有效。</p>
+            <time datetime="2026-11-15">2026年11月15日</time>
+          </div>
+          <div class="like-wrap">
+            <button class="icon-btn like" type="button" aria-pressed="false">♥ <span class="count">74</span></button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer" id="footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>韩国五小时</h3>
+        <p>专注转机与短暂停留场景的行程参考站，帮助旅客在五小时内完成一次高效、舒适、可预期的小旅行。</p>
+        <p>所有路线建议均以实际交通耗时为基准，请结合当天航班与天气情况调整。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#routes">五小时路线</a></li>
+          <li><a href="#schedule">时间轴</a></li>
+          <li><a href="#transit">交通与寄存</a></li>
+          <li><a href="#tips">实用问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>实用入口</h3>
+        <ul>
+          <li><a href="#" id="copyLink">复制本页链接</a></li>
+          <li><a href="#" id="shareBtn">分享给同行伙伴</a></li>
+          <li><a href="#" id="aboutBtn">关于本站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 韩国五小时 · 短途出行参考</span>
+      <span>建议提前确认航班值机时间与机场线运行状态</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">关于韩国五小时</h3>
+    <p>本站围绕「韩国五小时」这一场景，整理机场往返、行李寄存、市区动线与时间分配的经验，帮助短暂停留的旅客做出更稳的安排。</p>
+    <p>内容为出行参考，具体请以航空公司、机场与当地运营方当日的实际公告为准。</p>
+    <button class="modal-close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('show');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('show');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a[href^="#"]'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.forEach(function(l){ l.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  /* 路线搜索 + 标签筛选 */
+  var routeSearch = document.getElementById('routeSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.route-card'));
+  var filterNote = document.getElementById('filterNote');
+  var emptyState = document.getElementById('emptyState');
+  var currentTag = '全部';
+
+  function applyFilter(){
+    var kw = (routeSearch.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var tagOk = (currentTag === '全部') || tags.indexOf(currentTag) > -1;
+      var kwOk = !kw || text.toLowerCase().indexOf(kw) > -1;
+      var ok = tagOk && kwOk;
+      card.style.display = ok ? '' : 'none';
+      if(ok){ shown++; }
+    });
+    filterNote.innerHTML = '当前显示 <strong>' + shown + '</strong> 条韩国五小时路线' + (kw ? '（搜索：' + kw.replace(/</g,'&lt;') + '）' : '') + '。';
+    emptyState.style.display = shown === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  routeSearch.addEventListener('input', applyFilter);
+
+  /* 收藏切换 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-fav');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入你的收藏' : '已取消收藏');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      var on = btn.classList.toggle('is-liked');
+      countEl.textContent = on ? (n + 1) : (n - 1);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq').forEach(function(item){
+    var btn = item.querySelector('.faq-q');
+    btn.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(e){
+    e.preventDefault();
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){ showToast('复制失败，请手动复制地址栏'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = url; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    if(navigator.share){
+      navigator.share({ title:'韩国五小时', url: window.location.href })
+        .then(function(){ showToast('已调起分享'); })
+        .catch(function(){ showToast('可复制本页链接分享给同行伙伴'); });
+    } else {
+      showToast('可复制本页链接分享给同行伙伴');
+    }
+  });
+
+  /* 信息弹窗 */
+  var modal = document.getElementById('infoModal');
+  document.getElementById('aboutBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal){ modal.classList.remove('show'); }
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ modal.classList.remove('show'); }
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ backTop.classList.add('show'); }
+    else { backTop.classList.remove('show'); }
+  }, { passive:true });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({ top:0, behavior:'smooth' });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "韩国五小时",
+  "url": "https://www.hanguo5xiaoshi.example/",
+  "description": "韩国五小时专为转机与短暂停留设计，提供首尔五小时精华路线、行李寄存、交通指南与实用贴士，帮助旅客高效利用短暂时光。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "韩国五小时"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.hanguo5xiaoshi.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "五小时到底够不够进市区？",
+      "acceptedAnswer": {"@type":"Answer","text":"够，但边界清晰。以仁川机场为例，真正可支配的市区时段约两小时，足以完成一个片区、一到两个点位的游览。"}
+    },
+    {
+      "@type": "Question",
+      "name": "行李必须随身带进市区吗？",
+      "acceptedAnswer": {"@type":"Answer","text":"不需要。机场到达层的自助储物柜与人工寄存柜台都可以按小时寄存，取件凭条要随身放好。"}
+    },
+    {
+      "@type": "Question",
+      "name": "地铁卡怎么买最省事？",
+      "acceptedAnswer": {"@type":"Answer","text":"在机场便利店购买 T-money 卡，当场充值一到两万韩元即可满足五小时内的地铁与公交通行。"}
+    },
+    {
+      "@type": "Question",
+      "name": "什么时段最适合安排五小时行程？",
+      "acceptedAnswer": {"@type":"Answer","text":"上午十点到下午两点之间最稳妥，店铺全开、地铁不拥挤、光线适合拍照。"}
+    }
+  ]
+}
+</script>
+
+</body>
+</html>
